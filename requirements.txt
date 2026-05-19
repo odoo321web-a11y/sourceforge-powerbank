@@ -1,0 +1,9 @@
+# No external dependencies required.
+# This tool uses only Python standard library modules:
+# - csv
+# - argparse
+# - random
+# - datetime
+# - pathlib
+#
+# Python 3.7+ is required.
